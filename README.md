@@ -5,13 +5,15 @@
 <h2 align="center">Hi, I'm Kshitij Kumar Singh 👋</h2>
 
 <p align="center">
-  <strong>Innovator · Researcher · Hardware &amp; Embedded Systems Builder</strong><br>
+  <strong>Innovator of Manzil Smart Wheelchair · 3× INSPIRE MANAK &amp; IRIS Awardee · Published Researcher (5 Papers)</strong><br>
   📍 Varanasi, India · <em>"Technology should serve humanity — moving human lives forward."</em>
 </p>
 
 <p align="center">
   <a href="https://kshitij1314.github.io/THE-KSHITIJ/"><img src="https://img.shields.io/badge/🌐_Portfolio-THE_KSHITIJ-0a1226?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/kshitij-kumar-singh1314"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/KSHITIJ1314"><img src="https://img.shields.io/badge/X-@KSHITIJ1314-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://dev.to/kshitij1314"><img src="https://img.shields.io/badge/Dev.to-kshitij1314-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to"></a>
   <a href="https://orcid.org/0009-0004-0418-1467"><img src="https://img.shields.io/badge/ORCID-0009--0004--0418--1467-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="https://www.instagram.com/kshitij.1314"><img src="https://img.shields.io/badge/Instagram-@kshitij.1314-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:kshitijsinghrajputji@gmail.com"><img src="https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
