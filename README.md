@@ -5,7 +5,7 @@
 <h2 align="center">Hi, I'm Kshitij Kumar Singh 👋</h2>
 
 <p align="center">
-  <strong>Innovator of Manzil Smart Wheelchair · 3× INSPIRE MANAK &amp; IRIS Awardee · Published Researcher (5 Papers)</strong><br>
+  <strong>Innovator of Manzil Smart Wheelchair · 3× INSPIRE MANAK &amp; IRIS Awardee · Published Researcher (4 Papers)</strong><br>
   📍 Varanasi, India · <em>"Technology should serve humanity — moving human lives forward."</em>
 </p>
 
@@ -23,7 +23,7 @@
 ---
 
 ### 🚀 Flagship Builds & Research
-- **♿ [Manzil — Smart Wheelchair](https://kshitij1314.github.io/THE-KSHITIJ/#manzil):** Production-oriented dual-MCU (**STM32F407 + ESP32-S3**) smart wheelchair on **25.6V LiFePO4** with 6-level shared-authority drive, fail-safe 24V EM brakes, **JSN-SR04T** + **VL53L1X** cliff ToF, cross-validated **AD8232 ECG + MAX30102 SpO2** + **4G LTE/GNSS**, **10/10 SIL PASS**, & ₹40k–₹55k Indian BOM · [IRJET Paper](https://www.irjet.net/archives/V9/i12/IRJET-V9I12218.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24725603)
+- **♿ [Manzil — Smart Wheelchair](https://kshitij1314.github.io/THE-KSHITIJ/#manzil):** Production-oriented dual-MCU (**STM32F407 + ESP32-S3**) smart wheelchair on **25.6V LiFePO4** with 6-level shared-authority drive, fail-safe 24V EM brakes, **JSN-SR04T** + **VL53L1X** cliff ToF, cross-validated **AD8232 ECG + MAX30102 SpO2** + **4G LTE/GNSS**, **10/10 SIL PASS**, & ₹40k–₹55k Indian BOM · [IRJET Paper](https://www.irjet.net/archives/V9/i12/IRJET-V9I12218.pdf)
 - **🚁 [AEROPATH](https://kshitij1314.github.io/THE-KSHITIJ/#aeropath):** Autonomous 3-stage disaster-relief drone system (survey quadcopter, central base station, VTOL delivery) · [IRJET Paper](https://www.irjet.net/archives/V11/i11/IRJET-V11I1128.pdf)
 - **🧠 [NeuroComm](https://kshitij1314.github.io/THE-KSHITIJ/#neurocom):** Non-invasive P300/RSVP scalp-EEG BCI communication design for Locked-In Syndrome (IRIS Public Choice Project 2024) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24725673)
 - **🛡️ [SHAKTI](https://kshitij1314.github.io/THE-KSHITIJ/#shakti):** Discreet women's safety wearable system (Hardware Lead & Co-Ideator) · [IRJET Paper](https://www.irjet.net/archives/V11/i10/IRJET-V11I1095.pdf)
